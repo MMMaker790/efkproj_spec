@@ -3,3 +3,4 @@
 ## 今までまとめた仕様
 
 - [基本仕様](./spec/basic_specs.md)
+- [ノード基本仕様](./spec/node_specs.md)
