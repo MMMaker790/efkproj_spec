@@ -1,7 +1,7 @@
 # 共通
 
 ```xml
-<CommonValue>
+<CommonValues>
     <MaxGeneration>
         <Value>3</Value>
         <Infinite>True</Infinite>
@@ -27,7 +27,7 @@
         <Max>8</Max>
         <Min>2</Min>
     </GenerationTimeOffset>
-</CommonValue>
+</CommonValues>
 ```
 
 ## CommonValue
