@@ -1,0 +1,162 @@
+# 位置
+
+```xml
+<LocationValues>
+    <Type>1<Type>
+    <!-- Fixed等 -->
+</LocationValues>
+```
+
+## LocationValues
+
+位置プロパティのルート要素
+
+## Type
+
+位置制御の種類
+
+種類は以下の通り
+
+| XML上の数値 | 実際の種類 |
+| --- | --- |
+| 0 | 位置 |
+| 1 | 位置・加速・加速度 |
+| 2 | イージング |
+| 3 | 位置(Fカーブ) |
+
+0の場合省略される
+
+## 位置
+
+```xml
+<LocationValues>
+    <Fixed>
+        <X>1</X>
+        <Y>1</Y>
+        <Z>1</Z>
+    </Fixed>
+</LocationValues>
+```
+
+### Fixed
+
+位置タイプのルート要素
+
+#### X/Y/Z
+
+エフェクトの生成位置  
+0の場合省略される
+
+## 位置・加速・加速度
+
+```xml
+<type>1</type>
+<PVA>
+    <Location>
+        <Center>5</Center>
+        <Max>8</Max>
+        <Min>2</Min>
+    </Location>
+    <Velocity>
+        <Center>5</Center>
+        <Max>8</Max>
+        <Min>2</Min>
+    </Velocity>
+    <Acceleration>
+        <Center>5</Center>
+        <Max>8</Max>
+        <Min>2</Min>
+    </Acceleration>
+</PVA>
+```
+
+### PVA
+
+位置・加速・加速度タイプのルート要素
+
+#### Location/Velocity/Acceleration
+
+位置/加速/加速度の要素  
+エディタ上の名称は**位置**/**加速**/**加速度**
+
+##### Center
+
+**生存時間**の中心値  
+エディタ上の名称は**中心**  
+0の場合省略される
+
+##### Max/Min
+
+**生存時間**の最大値/最小値  
+この範囲でランダムなフレーム数生存する  
+エディタ上の名称は**振幅**  
+**中心** + **振幅**がMaxに、**中心** - **振幅**がMinになる  
+**振幅**が0の場合省略される
+
+## イージング
+
+```xml
+<type>2</type>
+<Easing>
+    <Start>
+        <X> <Center>5</Center> <Max>8</Max> <Min>2</Min> </X>
+        <Y> <Center>5</Center> <Max>8</Max> <Min>2</Min> </Y>
+        <Z> <Center>5</Center> <Max>8</Max> <Min>2</Min> </Z>
+    </Start>
+    <End>
+        <X> <Center>10</Center> <Max>13</Max> <Min>7</Min> </X>
+        <Y> <Center>10</Center> <Max>13</Max> <Min>7</Min> </Y>
+        <Z> <Center>10</Center> <Max>13</Max> <Min>7</Min> </Z>
+    </End>
+    <StartSpeed>-10</StartSpeed>
+    <EndSpeed>10</EndSpeed>
+</Easing>
+```
+
+### Easing
+
+イージングタイプのルート要素
+
+#### Start/End
+
+イージングの開始/終了位置  
+生成時に開始位置に、寿命が尽きる時に終了位置になる  
+エディタ上の名称は**始点**/**終点**  
+
+Center、Max/Minの構造は前述と同じ  
+Centerは0の場合、Max/Minは**振幅**が0の場合省略される
+
+#### StartSpeed/EndSpeed
+
+イージングの補完速度
+
+種類は以下の通り
+
+| XML上の数値 | 実際の種類 |
+| --- | --- |
+| 30 | 高速3 |
+| 20 | 高速2 |
+| 10 | 高速1 |
+| 0 | 等速 |
+| -10 | 低速1 |
+| -20 | 低速2 |
+| -30 | 低速3 |
+
+0の場合省略される
+
+## Fカーブ
+
+```xml
+<Type>3</Type>
+<LocationFCurve>
+    <FCurve>...</FCurve>
+</LocationFCurve>
+```
+
+### LocationFCurve
+
+Fカーブタイプのルート要素
+
+FCurveについては[Fカーブ](後でリンク入れる)を参照
+
+Keys以下の要素名はX/Y/Z
