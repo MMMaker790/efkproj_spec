@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="stylesheet" href="https://hacknock.github.io/lobsterjs/style.css">
+  </head>
+  <body>
+    <div id="content"></div>
+    <script type="module">
+      import { loadMarkdown } from 'https://hacknock.github.io/lobsterjs/lobster.js';
+      
+      async function loadPage(url) {
+        const contentDiv = document.getElementById('content');
+        try {
+          // 読み込み中にフィードバックを出す（任意）
+          contentDiv.style.opacity = '0.5';
+          await loadMarkdown(url, contentDiv);
+          contentDiv.style.opacity = '1';
+          // URLを更新してブラウザの履歴に残す（オプション）
+          window.history.pushState({}, '', url);
+        } catch (e) {
+          console.error(e);
+          contentDiv.style.opacity = '1';
+          contentDiv.innerHTML = `
+            <div style="color: red; border: 1px solid red; padding: 10px; margin: 20px;">
+              <strong>エラー: Markdownファイルの読み込みに失敗しました (${url})</strong><br>
+              原因として、ファイルが存在しないか、HTMLファイルを直接開いている（file:// プロトコル）ことが考えられます。<br>
+              VS Codeの <strong>Live Server</strong> などのローカルサーバーを使用して開いてください。
+            </div>
+          `;
+        }
+      }
+      
+      // 初期ページ読み込み
+      loadPage('./content.md');
+
+      // リンククリック時のインターセプト
+      document.addEventListener('click', async (e) => {
+        const target = e.target.closest('a');
+        if (target && target.getAttribute('href').endsWith('.md')) {
+          e.preventDefault();
+          const url = target.getAttribute('href');
+          await loadPage(url);
+        }
+      });
+
+      // ブラウザの「戻る」「進む」に対応
+      window.addEventListener('popstate', () => {
+        const currentPath = window.location.pathname.split('/').pop() || 'content.md';
+        const url = currentPath.endsWith('.md') ? `./${currentPath}` : './content.md';
+        loadPage(url);
+      });
+    </script>
+  </body>
+</html>
