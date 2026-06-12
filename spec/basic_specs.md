@@ -21,6 +21,23 @@
 </EffekseerProject>
 ```
 
+## EffekseerProject
+
+ルート要素
+
+## Root
+
+ルートノード  
+ルートノードは子以外の要素を持たない
+
+### Name
+
+ルートノードの名前
+
+### Children
+
+ルートノードの子ノード
+
 ## ToolVersion
 
 作成に使用したEffekseerのバージョン
