@@ -4,5 +4,5 @@
 
 - [基本仕様](./spec/basic_specs.md)
 - [ノード基本仕様](./spec/node_specs.md)
-- [共通](./spec/common_value.md)
+- [共通](./spec/common_values.md)
 - [位置](./spec/location_values.md)
