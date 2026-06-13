@@ -50,24 +50,26 @@
 ## 位置・加速・加速度
 
 ```xml
-<type>1</type>
-<PVA>
-    <Location>
-        <Center>5</Center>
-        <Max>8</Max>
-        <Min>2</Min>
-    </Location>
-    <Velocity>
-        <Center>5</Center>
-        <Max>8</Max>
-        <Min>2</Min>
-    </Velocity>
-    <Acceleration>
-        <Center>5</Center>
-        <Max>8</Max>
-        <Min>2</Min>
-    </Acceleration>
-</PVA>
+<LocationValues>
+    <type>1</type>
+    <PVA>
+        <Location>
+            <Center>5</Center>
+            <Max>8</Max>
+            <Min>2</Min>
+        </Location>
+        <Velocity>
+            <Center>5</Center>
+            <Max>8</Max>
+            <Min>2</Min>
+        </Velocity>
+        <Acceleration>
+            <Center>5</Center>
+            <Max>8</Max>
+            <Min>2</Min>
+        </Acceleration>
+    </PVA>
+</LocationValues>
 ```
 
 ### PVA
@@ -96,21 +98,23 @@
 ## イージング
 
 ```xml
-<type>2</type>
-<Easing>
-    <Start>
-        <X> <Center>5</Center> <Max>8</Max> <Min>2</Min> </X>
-        <Y> <Center>5</Center> <Max>8</Max> <Min>2</Min> </Y>
-        <Z> <Center>5</Center> <Max>8</Max> <Min>2</Min> </Z>
-    </Start>
-    <End>
-        <X> <Center>10</Center> <Max>13</Max> <Min>7</Min> </X>
-        <Y> <Center>10</Center> <Max>13</Max> <Min>7</Min> </Y>
-        <Z> <Center>10</Center> <Max>13</Max> <Min>7</Min> </Z>
-    </End>
-    <StartSpeed>-10</StartSpeed>
-    <EndSpeed>10</EndSpeed>
-</Easing>
+<LocationValues>
+    <type>2</type>
+    <Easing>
+        <Start>
+            <X> <Center>5</Center> <Max>8</Max> <Min>2</Min> </X>
+            <Y> <Center>5</Center> <Max>8</Max> <Min>2</Min> </Y>
+            <Z> <Center>5</Center> <Max>8</Max> <Min>2</Min> </Z>
+        </Start>
+        <End>
+            <X> <Center>10</Center> <Max>13</Max> <Min>7</Min> </X>
+            <Y> <Center>10</Center> <Max>13</Max> <Min>7</Min> </Y>
+            <Z> <Center>10</Center> <Max>13</Max> <Min>7</Min> </Z>
+        </End>
+        <StartSpeed>-10</StartSpeed>
+        <EndSpeed>10</EndSpeed>
+    </Easing>
+</LocationValues>
 ```
 
 ### Easing
@@ -147,10 +151,12 @@ Centerは0の場合、Max/Minは**振幅**が0の場合省略される
 ## Fカーブ
 
 ```xml
-<Type>3</Type>
-<LocationFCurve>
-    <FCurve>...</FCurve>
-</LocationFCurve>
+<LocationValues>
+    <Type>3</Type>
+    <LocationFCurve>
+        <FCurve>...</FCurve>
+    </LocationFCurve>
+</LocationValues>
 ```
 
 ### LocationFCurve
