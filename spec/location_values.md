@@ -57,19 +57,39 @@
     <type>1</type>
     <PVA>
         <Location>
-            <Center>5</Center>
-            <Max>8</Max>
-            <Min>2</Min>
+            <X>
+                <Center>5</Center>
+                <Max>8</Max>
+                <Min>2</Min>
+            </X>
+            <Y>
+                ...
+            </Y>
+            <Z>
+                ...
+            </Z>
         </Location>
         <Velocity>
-            <Center>5</Center>
-            <Max>8</Max>
-            <Min>2</Min>
+            <X>
+                ...
+            </X>
+            <Y>
+                ...
+            </Y>
+            <Z>
+                ...
+            </Z>
         </Velocity>
         <Acceleration>
-            <Center>5</Center>
-            <Max>8</Max>
-            <Min>2</Min>
+            <X>
+                ...
+            </X>
+            <Y>
+                ...
+            </Y>
+            <Z>
+                ...
+            </Z>
         </Acceleration>
     </PVA>
 </LocationValues>
@@ -84,13 +104,18 @@
 位置/加速/加速度の要素  
 エディタ上の名称は**位置**/**加速**/**加速度**
 
-##### Center
+##### X/Y/Z
+
+各値  
+CenterとMax/Minが両方省略される場合省略される
+
+###### Center
 
 各値の中心値  
 エディタ上の名称は**中心**  
 0の場合省略される
 
-##### Max/Min
+###### Max/Min
 
 各値の最大値/最小値  
 この範囲でランダムなフレーム数生存する  
