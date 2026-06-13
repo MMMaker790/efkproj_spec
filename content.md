@@ -6,4 +6,5 @@
 - [ノード基本仕様](./spec/node_specs.md)
 - [共通](./spec/common_values.md)
 - [位置](./spec/location_values.md)
+- [回転](./spec/rotation_values.md)
 - [Fカーブ](./spec/f_curve.md)
