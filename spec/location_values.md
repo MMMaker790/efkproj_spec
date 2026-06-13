@@ -32,9 +32,11 @@
 ```xml
 <LocationValues>
     <Fixed>
-        <X>1</X>
-        <Y>1</Y>
-        <Z>1</Z>
+        <Location>
+            <X>1</X>
+            <Y>1</Y>
+            <Z>1</Z>
+        </Location>
     </Fixed>
 </LocationValues>
 ```
