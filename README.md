@@ -11,6 +11,5 @@ Effekseer1.43以前のプロジェクトファイル(`.efkproj`)の仕様をま�
 ## ディレクトリ構成
 
 - [content.md](./content.md):目次
-- [index.html](./index.html):Markdownビューア
 - [spec/](./spec/):各項目毎の仕様
 - [LICENSE](./LICENSE):ライセンス
