@@ -1,0 +1,23 @@
+<UV>2</UV>
+<UVAnimation>
+    <Start>
+        <X>1</X>
+        <Y>1</Y>
+    </Start>
+    <Size>
+        <X>64</X>
+        <Y>64</Y>
+    </Size>
+    <FrameLength>
+        <Value>10</Value>
+        <Infinite>True</Infinite>
+    </FrameLength>
+    <FrameCountX>2</FrameCountX>
+    <FrameCountY>2</FrameCountY>
+    <LoopType>1</LoopType>
+    <StartSheet>
+        <Center>3</Center>
+        <Max>4</Max>
+        <Min>2</Min>
+    </StartSheet>
+</UVAnimation>

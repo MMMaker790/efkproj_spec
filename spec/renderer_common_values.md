@@ -1,0 +1,235 @@
+# 描画共通
+
+```xml
+<RendererCommonValues>
+    <ColorTexture>Texture/Particle.png</ColorTexture>
+    <AlphaBlend>0</AlphaBlend>
+    <Filter>0</Filter>
+    <Wrap>1</Wrap>
+    <ZWrite>True</ZWrite>
+    <ZTest>False</ZTest>
+    <FadeInType>1</FadeInType>
+    <FadeIn>
+        <Frame>10</Frame>
+        <StartSpeed>-10</StartSpeed>
+        <EndSpeed>10</EndSpeed>
+    </FadeIn>
+    <FadeOutType>1</FadeOutType>
+        <FadeOut>
+        <Frame>10</Frame>
+        <StartSpeed>-10</StartSpeed>
+        <EndSpeed>10</EndSpeed>
+    </FadeOut>
+    <UV>1</UV>
+    <!-- UIFixed等 -->
+    <ColorInheritType>1</ColorInheritType>
+    <Distortion>True</Distortion>
+    <DistortionIntensity>2</DistortionIntensity>
+</RendererCommonValues>
+```
+
+## RendererCommonValues
+
+描画共通プロパティのルート要素  
+子要素が全て省略時に省略される
+
+### ColorTexture
+
+読み込むテクスチャのパス  
+エディタ上の名称は**色/歪み画像**
+
+### AlphaBlend
+
+アルファブレンドの種類  
+エディタ上の名称は**ブレンド**
+
+種類は以下の通り
+
+| XML上の数値 | 実際の種類 |
+| --- | --- |
+| 0 | 不透明 |
+| 1 | 通常 |
+| 2 | 加算 |
+| 3 | 減算 |
+| 4 | 乗算 |
+
+1の場合省略される
+
+### Filter
+
+パーティクル表示時に適用されるフィルタ  
+エディタ上の名称は**フィルタ**
+
+種類は以下の通り
+
+| XML上の数値 | 実際の種類 |
+| --- | --- |
+| 0 | 最近傍 |
+| 1 | 線形 |
+
+1の場合省略される
+
+### Wrap
+
+画像の外側の処理  
+エディタ上の名称は**外側**
+
+種類は以下の通り
+
+| XML上の数値 | 実際の種類 |
+| --- | --- |
+| 0 | 繰り返し |
+| 1 | クランプ |
+
+0の場合省略される
+
+### ZWrite
+
+パーティクル表示時に深度情報を書き込むかのフラグ  
+深度情報書き込み後に、**深度テスト**が有効なパーティクルを描画すると、そのパーティクルが奥にある場合、描画されない  
+エディタ上の名称は**深度書き込み**  
+Falseの場合省略される
+
+### ZTest
+
+深度テストのフラグ  
+エディタ上の名称は**深度テスト**  
+Trueの場合省略される
+
+### FadeInType/FadeOutType
+
+フェードイン/アウトするかのフラグ(0=False、1=True)  
+エディタ上の名称は**フェードイン**/**フェードアウト**  
+0の場合省略される
+
+### FadeIn/FadeOut
+
+フェードイン/アウトの設定  
+子要素が全て省略時に省略される
+
+#### Frame
+
+フェードイン/アウトにかかるフレーム数  
+エディタ上の名称は**フレーム数**  
+1の場合省略される
+
+#### StartSpeed/EndSpeed
+
+フェードイン/アウトの補完速度  
+エディタ上の名称は**始点速度**/**終点速度**
+
+種類は以下の通り
+
+| XML上の数値 | 実際の種類 |
+| --- | --- |
+| 30 | 高速3 |
+| 20 | 高速2 |
+| 10 | 高速1 |
+| 0 | 等速 |
+| -10 | 低速1 |
+| -20 | 低速2 |
+| -30 | 低速3 |
+
+0の場合省略される
+
+### UV
+
+UV制御の種類
+
+種類は以下の通り
+
+| XML上の数値 | 実際の種類 |
+| --- | --- |
+| 0 | 標準 |
+| 1 | 固定 |
+| 2 | アニメーション |
+| 3 | スクロール |
+| 4 | Fカーブ |
+
+0の場合省略される
+
+#### 固定
+
+```xml
+<UV>1</UV>
+<UVFixed>
+    <Start>
+        <X>30</X>
+        <Y>30</Y>
+    </Start>
+    <Size>
+        <X>125</X>
+        <Y>125</Y>
+    </Size>
+</UVFixed>
+```
+
+##### UVFixed
+
+**固定**タイプのルート要素
+
+###### Start/Size
+
+UV座標の始点/終点  
+エディタ上の名称は**始点**/**大きさ**
+
+子要素が全て省略時に省略される
+
+**■ X/Y**
+
+各座標  
+0の場合省略される
+
+#### アニメーション
+
+```xml
+<UV>2</UV>
+<UVAnimation>
+    <Start>
+        <X>1</X>
+        <Y>1</Y>
+    </Start>
+    <Size>
+        <X>64</X>
+        <Y>64</Y>
+    </Size>
+    <FrameLength>
+        <Value>10</Value>
+        <Infinite>True</Infinite>
+    </FrameLength>
+    <FrameCountX>2</FrameCountX>
+    <FrameCountY>2</FrameCountY>
+    <LoopType>1</LoopType>
+    <StartSheet>
+        <Center>3</Center>
+        <Max>4</Max>
+        <Min>2</Min>
+    </StartSheet>
+</UVAnimation>
+```
+
+##### UVAnimation
+
+**アニメーション**タイプのルート要素
+
+###### Start/Size
+
+アニメーション一枚の始点/終点  
+構造は**固定**と同じ
+
+###### FrameLength
+
+アニメーション一枚の表示フレーム数  
+エディタ上の名称は**1枚あたりの時間**  
+子要素が全て省略時に省略される
+
+**■ Value**
+
+フレーム数(最小は1)  
+1の場合省略される
+
+**■ Infinite**
+
+アニメーション一枚だけを表示するフラグ  
+エディタ上の名称は**無限**  
+Falseの場合省略される
