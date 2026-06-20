@@ -45,7 +45,8 @@
 
 ### ToolVersion
 
-作成に使用したEffekseerのバージョン
+作成に使用したEffekseerのバージョン  
+.efkprojを使用する中での最新バージョンは1.43f
 
 ### Version
 
