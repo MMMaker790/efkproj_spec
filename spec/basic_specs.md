@@ -25,36 +25,36 @@
 
 ルート要素
 
-## Root
+### Root
 
 ルートノード  
 ルートノードは子以外の要素を持たない
 
-### Name
+#### Name
 
 ルートノードの名前
 
-### Children
+#### Children
 
 ルートノードの子ノード  
 子ノードが無い場合省略される
 
-## ToolVersion
+### ToolVersion
 
 作成に使用したEffekseerのバージョン
 
-## Version
+### Version
 
 ファイル形式のバージョン？情報求む
 
-## StartFrame
+### StartFrame
 
 エフェクトの開始フレーム
 
-## EndFrame
+### EndFrame
 
 エフェクトの終了フレーム
 
-## IsLoop
+### IsLoop
 
 ループフラグ
