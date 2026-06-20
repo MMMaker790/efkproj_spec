@@ -3,7 +3,7 @@
 ```xml
 <DrawingValues>
     <Type>0</Type>
-    <!-- RenderingOrder等 -->
+    <!-- Sprite等 -->
 </DrawingValues>
 ```
 
@@ -22,7 +22,7 @@
 | --- | --- | --- |
 | 0 | なし | なし |
 | 1 | スプライト | [./drawing_values/sprite.md](./drawing_values/sprite.md) |
-| 3 | リボン | |
+| 3 | リボン | [./drawing_values/ribbon.md](./drawing_values/ribbon.md) |
 | 4 | リング | |
 | 5 | モデル | |
 | 6 | 軌跡 | |
