@@ -8,4 +8,4 @@
 - [位置](./spec/location_values.md)
 - [回転](./spec/rotation_values.md)
 - [拡大](./spec/scaling_values.md)
-- [Fカーブ](./spec/f_curve.md)
+- [Fカーブ(キー)](./spec/f_curve/keys.md)
