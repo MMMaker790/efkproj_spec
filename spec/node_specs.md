@@ -18,10 +18,10 @@
 
 ノード情報のルート要素
 
-## Name
+### Name
 
 ノード名
 
-## Children
+### Children
 
 子ノード
