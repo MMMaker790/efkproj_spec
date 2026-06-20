@@ -1,0 +1,22 @@
+# Fカーブ
+
+```xml
+<LocationValues>
+    <Type>3</Type>
+    <LocationFCurve>
+        <FCurve>
+            <Keys>...</Keys>
+        </FCurve>
+    </LocationFCurve>
+</LocationValues>
+```
+
+## LocationFCurve
+
+**Fカーブ**タイプのルート要素
+
+### FCurve
+
+Fカーブの値
+
+Keysは[../f_curve/keys.md](../f_curve/keys.md)を参照
