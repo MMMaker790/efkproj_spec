@@ -1,5 +1,7 @@
 # .efkproj仕様まとめ
 
+このドキュメントはEffekseer 1.43fの.efkprojの仕様をまとめたものです
+
 ## 今までまとめた仕様
 
 - [基本仕様](./spec/basic_specs.md)
