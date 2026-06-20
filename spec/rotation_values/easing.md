@@ -1,4 +1,4 @@
-## イージング
+# イージング
 
 ```xml
 <RotationValues>
@@ -20,23 +20,23 @@
 </RotationValues>
 ```
 
-### Easing
+## Easing
 
 **イージング**タイプのルート要素
 
-#### Start/End
+### Start/End
 
 イージングの開始/終了角度   
 生成時に開始角度に、寿命が尽きる時に終了角度になる  
 エディタ上の名称は**始点**/**終点**  
 
-##### Center
+#### Center
 
 各値の中心値  
 エディタ上の名称は**中心**  
 0の場合省略される
 
-##### Max/Min
+#### Max/Min
 
 各値の最大値/最小値  
 この範囲でランダムなフレーム数生存する  
@@ -47,7 +47,7 @@
 Center、Max/Minの構造は[./pva.md](./pva.md)を参照  
 Centerは0の場合、Max/Minは**振幅**が0の場合省略される
 
-#### StartSpeed/EndSpeed
+### StartSpeed/EndSpeed
 
 イージングの補完速度  
 エディタ上の名称は**始点速度**/**終点速度**
