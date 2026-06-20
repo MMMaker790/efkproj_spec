@@ -19,4 +19,5 @@
 
 Fカーブの値
 
-Keysは[../f_curve/keys.md](../f_curve/keys.md)を参照
+Keysは[../f_curve/keys.md](../f_curve/keys.md)を参照  
+キーはX/Y/Zの三つ
