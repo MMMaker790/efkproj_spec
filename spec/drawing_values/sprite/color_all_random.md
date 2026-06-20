@@ -1,7 +1,7 @@
 # ランダム
 
 ```xml
-<DrawingValues>
+<Sprite>
     <ColorAll>1</ColorAll>
     <ColorAll_Random>
         <R>
@@ -19,7 +19,7 @@
             ...
         </A>
     </ColorAll_Random>
-</DrawingValues>
+</Sprite>
 ```
 
 ## ColorAll_Random

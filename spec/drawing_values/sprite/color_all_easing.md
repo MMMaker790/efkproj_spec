@@ -1,7 +1,7 @@
 # イージング
 
 ```xml
-<DrawingValues>
+<Sprite>
     <ColorAll>2</ColorAll>
     <ColorAll_Easing>
         <Start>
@@ -26,7 +26,7 @@
         <StartSpeed>-10</StartSpeed>
         <EndSpeed>10</EndSpeed>
     </ColorAll_Easing>
-</DrawingValues>
+</Sprite>
 ```
 
 ## ColorAll_Easing

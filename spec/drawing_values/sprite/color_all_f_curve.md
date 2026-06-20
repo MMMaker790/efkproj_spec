@@ -1,14 +1,14 @@
 # Fカーブ
 
 ```xml
-<DrawingValues>
+<Sprite>
     <ColorAll>3</ColorAll>
     <ColorAll_FCurve>
         <Fcurve>
             <Keys>...</Keys>
         </Fcurve>
     </ColorAll_FCurve>
-</DrawingValues>
+</Sprite>
 ```
 
 ## ColorAll_FCurve
