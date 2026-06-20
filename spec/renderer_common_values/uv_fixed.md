@@ -1,17 +1,19 @@
 # 固定
 
 ```xml
-<UV>1</UV>
-<UVFixed>
-    <Start>
-        <X>30</X>
-        <Y>30</Y>
-    </Start>
-    <Size>
-        <X>125</X>
-        <Y>125</Y>
-    </Size>
-</UVFixed>
+<RendererCommonValues>
+    <UV>1</UV>
+    <UVFixed>
+        <Start>
+            <X>30</X>
+            <Y>30</Y>
+        </Start>
+        <Size>
+            <X>125</X>
+            <Y>125</Y>
+        </Size>
+    </UVFixed>
+</RendererCommonValues>
 ```
 
 ## UVFixed

@@ -1,35 +1,37 @@
 # スクロール
 
 ```xml
-<UV>3</UV>
-<UVScroll>
-    <Start>
-        <X>
-            <Center>5</Center>
-            <Max>8</Max>
-            <Min>2</Min>
-        </X>
-        <Y>
-            ...
-        </Y>
-    </Start>
-    <Size>
-        <X>
-            ...
-        </X>
-        <Y>
-            ...
-        </Y>
-    </Size>
-    <Speed>
-        <X>
-            ...
-        </X>
-        <Y>
-            ...
-        </Y>
-    </Speed>
-</UVScroll>
+<RendererCommonValues>
+    <UV>3</UV>
+    <UVScroll>
+        <Start>
+            <X>
+                <Center>5</Center>
+                <Max>8</Max>
+                <Min>2</Min>
+            </X>
+            <Y>
+                ...
+            </Y>
+        </Start>
+        <Size>
+            <X>
+                ...
+            </X>
+            <Y>
+                ...
+            </Y>
+        </Size>
+        <Speed>
+            <X>
+                ...
+            </X>
+            <Y>
+                ...
+            </Y>
+        </Speed>
+    </UVScroll>
+</RendererCommonValues>
 ```
 
 ## UVScroll

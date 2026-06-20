@@ -1,20 +1,22 @@
 # Fカーブ
 
 ```xml
-<UV>4</UV>
-<UVFCurve>
-    <Start>
-        <Keys>
-            <X>
-                <StartType>1</StartType>
-                ...
-            </X>
-        </Keys>
-    </Start>
-    <Size>
-        ...
-    </Size>
-</UVFcurve>
+<RendererCommonValues>
+    <UV>4</UV>
+    <UVFCurve>
+        <Start>
+            <Keys>
+                <X>
+                    <StartType>1</StartType>
+                    ...
+                </X>
+            </Keys>
+        </Start>
+        <Size>
+            ...
+        </Size>
+    </UVFcurve>
+</RendererCommonValues>
 ```
 
 ## UVFCurve
