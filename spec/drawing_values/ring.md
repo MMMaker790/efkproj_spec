@@ -74,9 +74,9 @@
 
 | XML上の数値 | 実際の種類 | リンク |
 | --- | --- | --- |
-| 0 | 位置 | |
-| 1 | ランダム | |
-| 2 | イージング | |
+| 0 | 位置 | [./ring/viewing_angle_fixed.md](./ring/viewing_angle_fixed.md) |
+| 1 | ランダム | [./ring/viewing_angle_random.md](./ring/viewing_angle_random.md) |
+| 2 | イージング | [./ring/viewing_angle_easing.md](./ring/viewing_angle_easing.md) |
 
 ### Outer/Inner
 
