@@ -23,7 +23,7 @@
 | 0 | なし | なし |
 | 1 | スプライト | [./drawing_values/sprite.md](./drawing_values/sprite.md) |
 | 3 | リボン | [./drawing_values/ribbon.md](./drawing_values/ribbon.md) |
-| 4 | リング | |
+| 4 | リング | [./drawing_values/ring.md](./drawing_values/ring.md) |
 | 5 | モデル | |
 | 6 | 軌跡 | |
 
