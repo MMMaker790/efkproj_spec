@@ -87,9 +87,9 @@
 
 | XML上の数値 | 実際の種類 | リンク |
 | --- | --- | --- |
-| 0 | 位置 | |
-| 1 | 位置・速度・加速度 | |
-| 2 | イージング | |
+| 0 | 位置 | [./ring/outer_inner_fixed.md](./ring/outer_inner_fixed.md) |
+| 1 | 位置・速度・加速度 | [./ring/outer_inner_pva.md](./ring/outer_inner_pva.md) |
+| 2 | イージング | [./ring/outer_inner_easing.md](./ring/outer_inner_easing.md) |
 
 ### CenterRatio
 
