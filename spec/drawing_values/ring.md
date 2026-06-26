@@ -93,16 +93,16 @@
 
 ### CenterRatio
 
-リングの中心位置の制御種類    
+リングの中心位置の制御種類
 エディタ上の名称は**中心比率**  
 
 種類は以下の通り
 
 | XML上の数値 | 実際の種類 | リンク |
 | --- | --- | --- |
-| 0 | 位置 | |
-| 1 | ランダム | |
-| 2 | イージング | |
+| 0 | 位置 | [./ring/center_ratio_fixed.md](./ring/center_ratio_fixed.md) |
+| 1 | ランダム | [./ring/center_ratio_random.md](./ring/center_ratio_random.md) |
+| 2 | イージング | [./ring/center_ratio_easing.md](./ring/center_ratio_easing.md) |
 
 0の場合省略される
 
@@ -115,6 +115,6 @@
 
 | XML上の数値 | 実際の種類 | リンク |
 | --- | --- | --- |
-| 0 | 固定 | |
-| 1 | ランダム | |
-| 2 | イージング | |
+| 0 | 固定 | [./ring/outer_center_inner_color_fixed.md](./ring/outer_center_inner_color_fixed.md) |
+| 1 | ランダム | [./ring/outer_center_inner_color_random.md](./ring/outer_center_inner_color_random.md) |
+| 2 | イージング | [./ring/outer_center_inner_color_easing.md](./ring/outer_center_inner_color_easing.md) |
