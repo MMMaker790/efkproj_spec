@@ -59,5 +59,5 @@
 
 ##### Center/Max/Min
 
-[../../values/center_max_min.md](../../values/center_max_min.md)を参照  
+[../values/center_max_min.md](../values/center_max_min.md)を参照  
 Centerは0の場合省略される
