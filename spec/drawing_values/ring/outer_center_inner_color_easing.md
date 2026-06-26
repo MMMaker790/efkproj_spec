@@ -41,14 +41,8 @@
 
 **イージング**タイプのルート要素
 
-### Start/End
+### Start/End/StartSpeed/EndSpeed
 
-イージングの開始/終了色  
-生成時に開始色に、寿命が尽きる時に終了色になる  
-エディタ上の名称は**始点**/**終点**
+[../../easing/start_end.md](../../easing/start_end.md)を参照
 
 R/G/B/A、Max/Min/DrawnAsは[./outer_center_inner_color_random.md](./outer_center_inner_color_random.md)を参照
-
-### StartSpeed/EndSpeed
-
-[../../easing/start_end_speed.md](../../easing/start_end_speed.md)を参照

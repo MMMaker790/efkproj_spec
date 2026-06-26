@@ -24,15 +24,9 @@
 
 **イージング**タイプのルート要素
 
-### Start/End
+### Start/End/StartSpeed/EndSpeed
 
-イージングの開始/終了位置  
-生成時に開始位置に、寿命が尽きる時に終了位置になる  
-エディタ上の名称は**始点**/**終点**  
+[../easing/start_end.md](../easing/start_end.md)を参照
 
 Center、Max/Minの構造は[./pva.md](./pva.md)を参照  
 Centerは0の場合、Max/Minは**振幅**が0の場合省略される
-
-### StartSpeed/EndSpeed
-
-[../easing/start_end_speed.md](../easing/start_end_speed.md)を参照

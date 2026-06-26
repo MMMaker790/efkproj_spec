@@ -1,9 +1,21 @@
 # 始点速度/終点速度
 
 ```xml
+<Start>
+    <!-- 各プロパティによって異なる -->
+</Start>
+<End>
+    ...
+</End>
 <StartSpeed>10</StartSpeed>
 <EndSpeed>-10</EndSpeed>
 ```
+
+## Start/End
+
+イージングの開始/終了値  
+生成時に開始値に、寿命が尽きる時に終了値になる  
+エディタ上の名称は**始点**/**終点**  
 
 ## StartSpeed/EndSpeed
 
