@@ -28,3 +28,7 @@
 
 Center、Max/Minの構造は[./viewing_angle_random.md](./viewing_angle_random.md)を参照  
 Centerは360の場合、Max/Minは**振幅**が0の場合省略される
+
+### StartSpeed/EndSpeed
+
+[../../easing/start_end_speed.md](../../easing/start_end_speed.md)を参照

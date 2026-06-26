@@ -29,3 +29,8 @@
 エディタ上の名称は**始点**/**終点**
 
 Center、Max/Minは[./center_ratio_random.md](./center_ratio_random.md)を参照
+
+
+### StartSpeed/EndSpeed
+
+[../../easing/start_end_speed.md](../../easing/start_end_speed.md)を参照

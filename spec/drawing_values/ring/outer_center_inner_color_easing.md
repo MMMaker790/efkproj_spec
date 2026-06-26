@@ -51,19 +51,4 @@ R/G/B/A、Max/Min/DrawnAsは[./outer_center_inner_color_random.md](./outer_cente
 
 ### StartSpeed/EndSpeed
 
-イージングの補完速度  
-エディタ上の名称は**始点速度**/**終点速度**
-
-種類は以下の通り
-
-| XML上の数値 | 実際の種類 |
-| --- | --- |
-| 30 | 高速3 |
-| 20 | 高速2 |
-| 10 | 高速1 |
-| 0 | 等速 |
-| -10 | 低速1 |
-| -20 | 低速2 |
-| -30 | 低速3 |
-
-0の場合省略される
+[../../easing/start_end_speed.md](../../easing/start_end_speed.md)を参照
