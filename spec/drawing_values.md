@@ -24,7 +24,7 @@
 | 1 | スプライト | [./drawing_values/sprite.md](./drawing_values/sprite.md) |
 | 3 | リボン | [./drawing_values/ribbon.md](./drawing_values/ribbon.md) |
 | 4 | リング | [./drawing_values/ring.md](./drawing_values/ring.md) |
-| 5 | モデル | |
+| 5 | モデル | [./drawing_values/model.md](./drawing_values/model.md) |
 | 6 | 軌跡 | |
 
 1の場合省略される
