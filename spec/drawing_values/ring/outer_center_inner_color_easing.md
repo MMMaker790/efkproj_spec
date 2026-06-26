@@ -45,4 +45,7 @@
 
 [../../easing/start_end.md](../../easing/start_end.md)を参照
 
-R/G/B/A、Max/Min/DrawnAsは[./outer_center_inner_color_random.md](./outer_center_inner_color_random.md)を参照
+### R/G/B/A/Max/Min/DrawnAs
+
+[../../value/rgba.md](../../values/rgba.md)を参照  
+Max/Minは255の場合省略される

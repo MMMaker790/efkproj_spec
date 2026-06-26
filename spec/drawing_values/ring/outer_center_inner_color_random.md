@@ -34,19 +34,13 @@
 
 **ランダム**タイプのルート要素
 
-### R/G/B/A
+### R/G/B/A/Max/Min/DrawnAs
 
-各値
-
-#### Max/Min
-
-各値の最大値/最小値  
-エディタ上の名称は**最大**/**最小**  
+[../../value/rgba.md](../../value/rgba.md)を参照  
 以下の場合省略される
 
-- OuterColor_Random/InnerColor_Random: R/G/Bが255、Aが0
-- CenterColor_Random: R\G\B\Aが255
-
-#### DrawnAs
-
-不明
+- OuterColor_Random/InnerColor_Random:
+  - R/G/B: Max/Minが255
+  - A: Max/Minが0
+- CenterColor_Random:
+  - R/G/B/A: Max/Minが255
