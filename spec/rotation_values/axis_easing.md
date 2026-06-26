@@ -44,3 +44,13 @@
 ### Start/End/StartSpeed/EndSpeed
 
 [./easing.md](./easing.md)を参照
+
+#### X/Y/Z
+
+各値  
+子要素が全て省略時に省略される
+
+##### Center/Max/Min
+
+[../values/center_max_min.md](../values/center_max_min.md)を参照  
+Centerは0の場合省略される

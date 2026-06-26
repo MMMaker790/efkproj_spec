@@ -29,5 +29,13 @@
 
 ### Scale/Velocity/Acceleration
 
-[./pva.md](./pva.md)を参照  
-X/Y/Zが省略される
+角度/加速/加速度の要素  
+エディタ上の名称は**拡大率**/**拡大速度**/**拡大加速度**
+
+#### Center/Max/Min
+
+[../values/center_max_min.md](../values/center_max_min.md)を参照  
+Centerは以下の場合省略される
+
+- Scale: 1
+- Velocity/Acceleration: 0

@@ -72,6 +72,17 @@
 Center、Max/Minの構造は[./pva.md](./pva.md)を参照  
 Centerは0の場合、Max/Minは**振幅**が0の場合省略される
 
-### Location/Velocity/Acceleration
+### Rotation/Velocity/Acceleration
 
-[./pva.md](./pva.md)を参照
+角度/加速/加速度の要素  
+エディタ上の名称は<strong>角度(度)</strong>/<strong>角加速(度)</strong>/<strong>角加速度(度)</strong>
+
+#### X/Y/Z
+
+各値  
+子要素が全て省略時に省略される
+
+##### Center/Max/Min
+
+[../values/center_max_min.md](../values/center_max_min.md)を参照  
+Centerは0の場合省略される

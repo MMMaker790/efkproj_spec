@@ -24,11 +24,11 @@
 
 **単一 イージング**タイプのルート要素
 
-### Start/End
+### Start/End/StartSpeed/EndSpeed
 
-[./easing.md](./easing.md)を参照  
-X/Y/Zが省略される
+[../easing/start_end.md](../easing/start_end.md)を参照
 
-### StartSpeed/EndSpeed
+#### Center/Max/Min
 
-[./easing.md](./easing.md)を参照
+[../values/center_max_min.md](../values/center_max_min.md)を参照  
+Centerは1の場合省略される

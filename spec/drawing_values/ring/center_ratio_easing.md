@@ -26,4 +26,7 @@
 
 [../../easing/start_end.md](../../easing/start_end.md)を参照
 
-Center、Max/Minは[./center_ratio_random.md](./center_ratio_random.md)を参照
+#### Center/Max/Min
+
+[../../values/center_max_min.md](../../values/center_max_min.md)を参照  
+Centerは0.5の場合省略される

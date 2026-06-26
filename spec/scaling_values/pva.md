@@ -55,18 +55,12 @@
 #### X/Y/Z
 
 各値  
-CenterとMax/Minが両方省略される場合省略される
+子要素が全て省略時に省略される
 
-##### Center
+##### Center/Max/Min
 
-各値の中心値  
-エディタ上の名称は**中心**  
-Scale内のCenterは1の場合、それ以外は0の場合省略される
+[../values/center_max_min.md](../values/center_max_min.md)を参照  
+Centerは以下の場合省略される
 
-##### Max/Min
-
-各値の最大値/最小値  
-この範囲でランダムなフレーム数生存する  
-エディタ上の名称は**振幅**  
-**中心** + **振幅**がMaxに、**中心** - **振幅**がMinになる  
-**振幅**が0の場合省略される
+- Scale: 1
+- Velocity/Acceleration: 0

@@ -49,5 +49,12 @@
 UV座標の変化速度  
 エディタ上の名称は**移動速度**
 
-Center、Max/Minの構造は[./uv_animation.md](./uv_animation.md)を参照  
-Centerは0の場合、Max/Minは**振幅**が0の場合省略される
+#### X/Y
+
+各値  
+子要素が全て省略時に省略される
+
+##### Center/Max/Min
+
+[../values/center_max_min.md](../values/center_max_min.md)を参照  
+Centerは0の場合省略される

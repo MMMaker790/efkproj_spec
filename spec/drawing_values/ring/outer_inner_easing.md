@@ -35,4 +35,14 @@
 
 [../../easing/start_end.md](../../easing/start_end.md)を参照
 
-X/Y、Center/Max/Minは[./outer_inner_pva.md](./outer_inner_pva.md)を参照
+#### X/Y
+
+各値
+
+##### Center/Max/Min
+
+[../../values/center_max_min.md](../../values/center_max_min.md)を参照  
+Centerは以下の場合省略される
+
+- Outer_PVA: Xが2、Yが0
+- Inner_PVA: Xが1、Yが0
