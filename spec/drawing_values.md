@@ -25,6 +25,6 @@
 | 3 | リボン | [./drawing_values/ribbon.md](./drawing_values/ribbon.md) |
 | 4 | リング | [./drawing_values/ring.md](./drawing_values/ring.md) |
 | 5 | モデル | [./drawing_values/model.md](./drawing_values/model.md) |
-| 6 | 軌跡 | |
+| 6 | 軌跡 | [./drawing_values/track.md](./drawing_values/track.md) |
 
 1の場合省略される

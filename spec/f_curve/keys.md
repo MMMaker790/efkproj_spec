@@ -33,17 +33,17 @@
 </Keys>
 ```
 
-# Keys
+## Keys
 
 各キー
 
-## キー名
+### キー名
 
 Fカーブによって変化する値  
 キー名はFカーブを適用する値によって変化する  
 キーが無い場合省略される
 
-### SrartType/EndType
+#### SrartType/EndType
 
 一番最初/最後のキーから外側の処理  
 
@@ -57,39 +57,39 @@ Fカーブによって変化する値
 
 0の場合省略される
 
-### OffsetMax/OffsetMin
+#### OffsetMax/OffsetMin
 
 この値の範囲内のランダムな値が全キーに加算される  
 エディタ上の名称は**オフセット**
 
-### Sampling
+#### Sampling
 
 サンプリング数  
 値が小さいほどFカーブに忠実に変化する  
 Effekseerは実際にはFカーブを近似した値を用いている  
 最小は1
 
-### Key(N)
+#### Key(N)
 
 各キー  
 最初のキーから順にKey0、Key1...と続く
 
-#### Frame
+##### Frame
 
 キーが設定されたフレーム  
 エディタ上の名称は**フレーム**
 
-#### Value
+##### Value
 
 キーの値  
 エディタ上の名称は**値**
 
-#### LeftX/LeftY/RightX/RightY
+##### LeftX/LeftY/RightX/RightY
 
 キー間の動きにカーブを付けるためのアンカーの位置  
 エディタ上の名称は**左**/**右**
 
-#### InterpolationType
+##### InterpolationType
 
 そのキーの後の補完方法  
 エディタ上の名称は**補完**

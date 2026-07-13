@@ -140,6 +140,7 @@
 
 座標の値  
 以下の場合省略される
+
 - Position_Fixed_LL: Xが-0.5、Yが-0.5
 - Position_Fixed_LR: Xが0.5、Yが-0.5
 - Position_Fixed_UL: Xが-0.5、Yが0.5
