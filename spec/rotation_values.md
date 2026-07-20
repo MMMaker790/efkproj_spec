@@ -9,8 +9,9 @@
 
 ## RotationValues
 
-回転プロパティのルート要素  
-**角度**タイプかつ全ての値が0の場合省略される
+回転プロパティのルート要素
+
+- **省略条件**: 子要素が全て省略
 
 ### Type
 
@@ -27,4 +28,4 @@
 | 4 | 任意軸 イージング | [./rotation_values/axis_easing.md](./rotation_values/axis_easing.md) |
 | 5 | 角度(Fカーブ) | [./rotation_values/f_curve.md](./rotation_values/f_curve.md) |
 
-0の場合省略される
+- **省略条件**: 0
