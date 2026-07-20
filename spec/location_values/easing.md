@@ -24,16 +24,20 @@
 
 **イージング**タイプのルート要素
 
+- **省略条件**: 子要素が全て省略
+
 ### Start/End/StartSpeed/EndSpeed
 
 [../easing/start_end.md](../easing/start_end.md)を参照
 
 #### X/Y/Z
 
-各値  
-子要素が全て省略時に省略される
+各値
+
+- **省略条件**: 子要素が全て省略
 
 ##### Center/Max/Min
 
-[../values/center_max_min.md](../values/center_max_min.md)を参照  
-Centerは0の場合省略される
+[../values/center_max_min.md](../values/center_max_min.md)を参照
+
+- **Centerの省略条件**: 0
