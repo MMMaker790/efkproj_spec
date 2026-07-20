@@ -9,8 +9,9 @@
 
 ## DrawingValues
 
-描画プロパティのルート要素  
-**スプライト**タイプかつ全ての子要素の省略時に省略される
+描画プロパティのルート要素
+
+- **省略条件**: 子要素が全て省略
 
 ### Type
 
@@ -27,4 +28,4 @@
 | 5 | モデル | [./drawing_values/model.md](./drawing_values/model.md) |
 | 6 | 軌跡 | [./drawing_values/track.md](./drawing_values/track.md) |
 
-1の場合省略される
+- **省略条件**: 1
