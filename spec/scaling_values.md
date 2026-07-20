@@ -9,8 +9,9 @@
 
 ## ScalingValues
 
-位置プロパティのルート要素  
-**拡大率**タイプかつ全ての値が1の場合省略される
+位置プロパティのルート要素
+
+- **省略条件**: 子要素が全て省略
 
 ## Type
 
@@ -27,4 +28,4 @@
 | 4 | 単一 イージング | [./scaling_values/single_easing.md](./scaling_values/single_easing.md) |
 | 5 | 拡大率(Fカーブ) | [./scaling_values/f_curve.md](./scaling_values/f_curve.md) |
 
-0の場合省略される
+- **省略条件**: 0
