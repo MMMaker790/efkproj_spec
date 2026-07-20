@@ -102,12 +102,9 @@
 
 ### Center/Max/Min
 
-[./values/center_max_min.md](./values/center_max_min.md)を参照  
-値は整数  
+[./values/center_max_min.md](./values/center_max_min.md)を参照
 
-- **省略条件**:
-  - Center: 100
-  - Max/Min: **振幅**が0
+- **Centerの省略条件**: 100
 
 ## GenerationTime
 
@@ -118,12 +115,9 @@
 
 ### Center/Max/Min
 
-[./values/center_max_min.md](./values/center_max_min.md)を参照  
-値は整数  
+[./values/center_max_min.md](./values/center_max_min.md)を参照
 
-- **省略条件**:
-  - Center: 1
-  - Max/Min: **振幅**が0
+- **Centerの省略条件**: 1
 
 ## GenerationTimeOffset
 
@@ -134,10 +128,7 @@
 
 ### Center/Max/Min
 
-[./values/center_max_min.md](./values/center_max_min.md)を参照  
-値は整数  
+[./values/center_max_min.md](./values/center_max_min.md)を参照
 
-- **省略条件**:
-  - Center: 0
-  - Max/Min: **振幅**が0
+- **Centerの省略条件**: 0
   
